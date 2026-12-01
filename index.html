@@ -445,96 +445,279 @@
      * 3. Replace the object assigned to `DEFAULT_CATALOG_DATA` below with your
      *    copied JSON, save `index.html`, and share or host the updated file.
      *************************************************************************/
-    const DEFAULT_CATALOG_DATA = {
-      exportedAt: "2026-12-01T00:00:00.000Z",
-      data: {
-        [STORAGE_KEYS.COMICS]: [
+    const DEFAULT_CATALOG_DATA = { 
+  "app": "Burmese Comic Read Online",
+  "exportedAt": "2026-12-01T16:00:11.300Z",
+  "data": {
+    "bcro_v3_comics": [
+      {
+        "id": "series-1796056134959",
+        "title": "Infernal Hulk",
+        "burmeseTitle": "Infernal Hulk",
+        "publisher": "Marvel",
+        "status": "Ongoing",
+        "genres": [
+          "Horror"
+        ],
+        "characters": [
+          "Hulk",
+          "Bruce Banner",
+          "Eldest",
+          "David Bridger",
+          "Mr.Fantastic",
+          "Invisible Woman",
+          "Johnny Storm",
+          "Human Torch",
+          "The Thing",
+          "Iron Man",
+          "Captain Marvel",
+          "Vision",
+          "Captain America",
+          "Steve Rogers",
+          "Spider-Man.Peter Parker"
+        ],
+        "author": "Author:Philip Kennedy Johnson,Translated by Neo",
+        "featured": true,
+        "updatedAt": "Just now",
+        "synopsis": "Eldestလို့ခေါ်တဲ့ရှေးဟောင်းမိစ္ဆာတစ်ပါးဟာ Bruce Bannerနှင့်Hulkကိုခွဲထုတ်လိုက်ပြီးHulkကိုဝင်ပူးလိုက်တဲ့အခါမှာတော့စွမ်းအားအလွန်ကြီးပြီး ကြောက်မက်ဖွယ်ကောင်းတဲ့သတ္တဝါဆန်းကြီးဖြစ်လာပြီး ကမ္ဘာကြီးကိုရှေးခေတ်မကောင်းဆိုးဝါးတွေနဲ့လွှမ်းမိုးဖို့ကြိုးစားလာပါတော့တယ်။ထိုကြိုးစားမှုကိုတားဆီးဖို့အတွက် Marvelသူရဲကောင်းတွေInfernal Hulkကိုဘယ်လိုရင်ဆိုင်သွားရမလဲဆိုတာကိုဖတ်ရှုရမှာပါ။",
+        "cover": "photo_2026-11-28_20-03-24.jpg",
+        "ratings": [
+          5
+        ],
+        "comments": [],
+        "issues": [
           {
-            id: "batman-gotham-mm",
-            title: "Batman: Shadows of Gotham",
-            burmeseTitle: "လင်းနို့လူသား - ဂေါသမ်မြို့၏ အရိပ်များ",
-            publisher: "DC Comics",
-            status: "Ongoing",
-            genres: ["Action", "Crime", "Mystery"],
-            characters: ["Batman", "Nightwing"],
-            author: "Burmese Comic Team (Translator: Ko Thura)",
-            featured: true,
-            updatedAt: "Today",
-            synopsis: "A gritty Burmese translation following Batman through rainy nights in Gotham as a new syndicate targets corrupt officials.",
-            cover: makeCoverSvg("Batman: Shadows of Gotham", "ဂေါသမ်မြို့၏ အရိပ်များ", "DC COMICS", "#141928", "#271b33", "#e63946"),
-            ratings: [5, 5, 4, 5],
-            comments: [
-              { id: "c1", author: "Aung Kyaw", isVip: true, text: "မြန်မာဘာသာပြန် စကားလုံးရွေးချယ်မှု အရမ်းမိုက်တယ်! Issue #1 free ဖတ်လို့ရတာ ကျေးဇူးပါ။", createdAt: "2 hours ago" }
-            ],
-            issues: [
-              { id: "bat-1", number: 1, title: "Issue #1: Rain Over Gotham (အပိုင်း ၁ - အခမဲ့)", price: "FREE", isPaid: false, unlockCode: "", releaseDate: "Nov 28, 2026", pages: [] },
-              { id: "bat-2", number: 2, title: "Issue #2: Midnight Ledger (အပိုင်း ၂ - VIP)", price: "2,500 MMK", isPaid: true, unlockCode: "VIP-BATMAN-02", releaseDate: "Nov 30, 2026", pages: [] }
-            ]
-          },
-          {
-            id: "spiderman-crimson-mm",
-            title: "Spider-Man: Crimson Web",
-            burmeseTitle: "ပင့်ကူလူသား - သွေးနီပင့်ကူအိမ်",
-            publisher: "Marvel Comics",
-            status: "Ongoing",
-            genres: ["Action", "Sci-Fi", "Adventure"],
-            characters: ["Spider-Man"],
-            author: "Burmese Comic Team (Translator: Ma Su)",
-            featured: true,
-            updatedAt: "Yesterday",
-            synopsis: "Peter Parker balances university exams, city patrols, and high-tech threats in this crisp Burmese comic edition.",
-            cover: makeCoverSvg("Spider-Man: Crimson Web", "သွေးနီပင့်ကူအိမ်", "MARVEL", "#261218", "#3b1422", "#ef4444"),
-            ratings: [5, 4, 5],
-            comments: [],
-            issues: [
-              { id: "spd-1", number: 1, title: "Issue #1: Queens Rooftops (အပိုင်း ၁ - အခမဲ့)", price: "FREE", isPaid: false, unlockCode: "", releaseDate: "Nov 25, 2026", pages: [] },
-              { id: "spd-2", number: 2, title: "Issue #2: Oscorp Signal (အပိုင်း ၂ - VIP)", price: "2,500 MMK", isPaid: true, unlockCode: "VIP-SPIDEY-02", releaseDate: "Nov 29, 2026", pages: [] }
-            ]
-          },
-          {
-            id: "yangon-chronicles-mm",
-            title: "Yangon Night Guardians",
-            burmeseTitle: "ရန်ကုန်ည ကာကွယ်သူများ",
-            publisher: "Burmese Indie",
-            status: "Ongoing",
-            genres: ["Fantasy", "Supernatural", "Action"],
-            characters: ["Thadin"],
-            author: "Burmese Comic Studio (Translator: Wai Yan)",
-            featured: true,
-            updatedAt: "2 days ago",
-            synopsis: "Original Burmese supernatural action comic blending heritage folklore with fast-paced urban comic storytelling.",
-            cover: makeCoverSvg("Yangon Night Guardians", "ရန်ကုန်ည ကာကွယ်သူများ", "BURMESE INDIE", "#122324", "#1b2838", "#f59e0b"),
-            ratings: [5, 5, 5, 4, 5],
-            comments: [],
-            issues: [
-              { id: "yng-1", number: 1, title: "Issue #1: Lanterns of the East (အပိုင်း ၁ - အခမဲ့)", price: "FREE", isPaid: false, unlockCode: "", releaseDate: "Nov 22, 2026", pages: [] },
-              { id: "yng-2", number: 2, title: "Issue #2: Temple of Echoes (အပိုင်း ၂ - VIP)", price: "3,000 MMK", isPaid: true, unlockCode: "VIP-YANGON-02", releaseDate: "Nov 27, 2026", pages: [] }
+            "id": "iss-1796139928151",
+            "number": 1,
+            "title": "Issue #1: Rise",
+            "price": "FREE",
+            "isPaid": false,
+            "unlockCode": "",
+            "releaseDate": "Nov 30, 2026",
+            "pageCount": 25,
+            "pages": [
+              "photo_2026-11-28_20-03-24.jpg",
+              "photo_2026-11-28_20-03-30.jpg",
+              "Page 1.png",
+              "Page 2.png",
+              "Page 3.png",
+              "Page 4.png",
+              "Page 5.png",
+              "Page 6.png",
+              "Page 7.png",
+              "Page 8.png",
+              "Page 9.png",
+              "Page 10.png",
+              "Page 11.png",
+              "Page 12.png",
+              "Page 13.png",
+              "Page 14.png",
+              "Page 15.png",
+              "Page 16.png",
+              "Page 17.png",
+              "Page 18.png",
+              "Page 19.png",
+              "Page 20.png",
+              "Page 21.png",
+              "Page 22.png",
+              "Page 23.png"
             ]
           }
-        ],
-        [STORAGE_KEYS.CHARACTERS]: [
+        ]
+      }
+    ],
+    "bcro_v3_characters": [
+      {
+        "id": "char-batman",
+        "name": "Batman",
+        "role": "Detective Vigilante (ဂေါသမ် ကာကွယ်သူ)",
+        "bio": "Master detective and tactician defending Gotham from crime syndicates.",
+        "image": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22pg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23171c2e%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232b1d38%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22240%22%20height%3D%22240%22%20rx%3D%2228%22%20fill%3D%22url(%23pg)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22120%22%20cy%3D%22102%22%20r%3D%2252%22%20fill%3D%22%23e63946%22%20opacity%3D%220.22%22%20stroke%3D%22%23e63946%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22114%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22900%22%3EBA%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22178%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%3EBatman%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fbbf24%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22700%22%3EDC%20Vigilante%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E"
+      },
+      {
+        "id": "char-spiderman",
+        "name": "Spider-Man",
+        "role": "Friendly Neighborhood Hero",
+        "bio": "Agile hero balancing everyday life, science, and city-wide threats.",
+        "image": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22pg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232b131a%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%233d1624%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22240%22%20height%3D%22240%22%20rx%3D%2228%22%20fill%3D%22url(%23pg)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22120%22%20cy%3D%22102%22%20r%3D%2252%22%20fill%3D%22%23ef4444%22%20opacity%3D%220.22%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22114%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22900%22%3ESP%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22178%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%3ESpider-Man%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fbbf24%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22700%22%3ECrimson%20Hero%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E"
+      },
+      {
+        "id": "char-thadin",
+        "name": "Thadin",
+        "role": "Yangon Night Guardian (ရန်ကုန်ည ကာကွယ်သူ)",
+        "bio": "Protector of hidden spiritual districts across Yangon.",
+        "image": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22pg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23142627%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231e2e42%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22240%22%20height%3D%22240%22%20rx%3D%2228%22%20fill%3D%22url(%23pg)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22120%22%20cy%3D%22102%22%20r%3D%2252%22%20fill%3D%22%23f59e0b%22%20opacity%3D%220.22%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22114%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22900%22%3ETH%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22178%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%3EThadin%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fbbf24%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22700%22%3EBurmese%20Spirit%20Hero%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E"
+      },
+      {
+        "id": "char-1796056468150-5vp",
+        "name": "Hulk",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-gl7",
+        "name": "Bruce Banner",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-pwk",
+        "name": "Eldest",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-7i0",
+        "name": "David Bridger",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-cft",
+        "name": "Mr.Fantastic",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-unv",
+        "name": "Invisible Woman",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-wcw",
+        "name": "Johnny Storm",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-1xp",
+        "name": "Human Torch",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-0d1",
+        "name": "The Thing",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-k16",
+        "name": "Iron Man",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-z93",
+        "name": "Captain Marvel",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-bxe",
+        "name": "Vision",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-9hy",
+        "name": "Captain America",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-kpd",
+        "name": "Steve Rogers",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      },
+      {
+        "id": "char-1796056468150-fjq",
+        "name": "Spider-Man.Peter Parker",
+        "role": "Comic Character",
+        "bio": "Appears in Marvel.",
+        "image": ""
+      }
+    ],
+    "bcro_v3_publishers": [
+      {
+        "id": "pub-dc",
+        "name": "DC Comics",
+        "region": "USA / Burmese Translation",
+        "description": "Iconic superhero and detective tales translated into Burmese.",
+        "image": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%20viewBox%3D%220%200%20240%20240%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22pg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141c30%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231e2947%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22240%22%20height%3D%22240%22%20rx%3D%2228%22%20fill%3D%22url(%23pg)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22120%22%20cy%3D%22102%22%20r%3D%2252%22%20fill%3D%22%233b82f6%22%20opacity%3D%220.22%22%20stroke%3D%22%233b82f6%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22114%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22900%22%3EDC%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22178%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%3EDC%20Comics%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22120%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fbbf24%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22700%22%3EUSA%20Imprint%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E"
+      },
+      {
+        "id": "pub-1796139956808-2t4",
+        "name": "Marvel",
+        "region": "Burmese Edition",
+        "description": "Comic publisher / imprint on Burmese Comic Read Online.",
+        "image": ""
+      }
+    ],
+    "bcro_v3_unlocked": [],
+    "bcro_v3_codes": [
+      {
+        "code": "MM-ALL-2026",
+        "scope": "ALL",
+        "label": "Master VIP Pass (All Paid Comics)",
+        "active": true,
+        "usedCount": 0,
+        "assignedReader": "Any VIP"
+      },
+      {
+        "code": "VIP-BATMAN-02",
+        "scope": "bat-2",
+        "label": "Batman: Shadows of Gotham — Issue #2",
+        "active": true,
+        "usedCount": 0,
+        "assignedReader": "Unassigned"
+      },
+      {
+        "code": "VIP-SPIDEY-02",
+        "scope": "spd-2",
+        "label": "Spider-Man: Crimson Web — Issue #2",
+        "active": true,
+        "usedCount": 0,
+        "assignedReader": "Unassigned"
+      },
+      {
+        "code": "VIP-YANGON-02",
+        "scope": "yng-2",
+        "label": "Yangon Night Guardians — Issue #2",
+        "active": true,
+        "usedCount": 0,
+        "assignedReader": "Unassigned"
+      }
+    ],
+    "bcro_v3_security": {
+      "pinSalt": "s_mx3hapg2_m1v8",
+      "pinHash": "0bebf4454c8a6dfc",
+      "antiReshare": true,
+      "watermark": "BCRO VIP • ANTI-RESHARE",
+      "updatedAt": "11/30/2026, 10:54:38 PM"
+    },
+    "bcro_v3_bans": []
+  }
+
+        
           {
-            id: "char-batman",
-            name: "Batman",
-            role: "Detective Vigilante (ဂေါသမ် ကာကွယ်သူ)",
-            bio: "Master detective and tactician defending Gotham from crime syndicates.",
-            image: makePortraitSvg("Batman", "DC Vigilante", "#171c2e", "#2b1d38", "#e63946")
-          },
-          {
-            id: "char-spiderman",
-            name: "Spider-Man",
-            role: "Friendly Neighborhood Hero",
-            bio: "Agile hero balancing everyday life, science, and city-wide threats.",
-            image: makePortraitSvg("Spider-Man", "Crimson Hero", "#2b131a", "#3d1624", "#ef4444")
-          },
-          {
-            id: "char-thadin",
-            name: "Thadin",
-            role: "Yangon Night Guardian (ရန်ကုန်ည ကာကွယ်သူ)",
-            bio: "Protector of hidden spiritual districts across Yangon.",
-            image: makePortraitSvg("Thadin", "Burmese Spirit Hero", "#142627", "#1e2e42", "#f59e0b")
-          }
-        ],
+
         [STORAGE_KEYS.PUBLISHERS]: [
           {
             id: "pub-dc",
@@ -567,7 +750,7 @@
         [STORAGE_KEYS.UNLOCKED]: [],
         [STORAGE_KEYS.BANS]: []
       }
-    };
+    ;
 
     function unwrapCatalogPayload(raw) {
       if (!raw || typeof raw !== "object") return {};
